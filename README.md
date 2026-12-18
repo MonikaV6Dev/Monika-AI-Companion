@@ -1,7 +1,7 @@
 # Monika-AI-Companion
 A free fan-made Monika companion app for DDLC. Runs on your own PC. Not affiliated with Team Salvato.
 ==============================================================================
-  MONIKA COMPANION   v0.11.58 alpha 5
+  MONIKA COMPANION   V6.0 Full Release!
   A free, fan-made companion app for Doki Doki Literature Club
   Made by MonikaV6Dev
 ==============================================================================
