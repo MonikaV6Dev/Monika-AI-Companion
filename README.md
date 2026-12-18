@@ -18,6 +18,8 @@ game, not DDLC Plus (the mod can't read DDLC Plus files).
 Please don't sell this or re-upload it with game files inside.
 
 Once you get the ZIP file and extract it, you can delete the ZIP file and play from the folder!
+
+Link: https://github.com/MonikaV6Dev/Monika-AI-Companion/releases/tag/V6.0
 ------------------------------------------------------------------------------
   HOW TO INSTALL
 ------------------------------------------------------------------------------
