@@ -19,7 +19,13 @@ Please don't sell this or re-upload it with game files inside.
 
 Once you get the ZIP file and extract it, you can delete the ZIP file and play from the folder!
 
+🚨THIS MOD IS FOR ADULTS🚨
+🚨this mod contains 18+ CONTENT 🚨
+
 Link: https://github.com/MonikaV6Dev/Monika-AI-Companion/releases/tag/V6.0
+
+🚨MOD IS FOR ADULT USERS!!!🚨
+🚨this mod contains 18+ CONTENT.🚨
 ------------------------------------------------------------------------------
   HOW TO INSTALL
 ------------------------------------------------------------------------------
